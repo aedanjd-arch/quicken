@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quicken Finance - Deployment Guide</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #1a1a1a; color: #fff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; padding: 40px; line-height: 1.6; }
+    .container { max-width: 900px; margin: 0 auto; }
+    h1 { font-size: 32px; margin-bottom: 10px; color: #3b82f6; }
+    .subtitle { color: #888; margin-bottom: 30px; font-size: 16px; }
+    .step { background: #242424; border-left: 4px solid #3b82f6; padding: 20px; margin-bottom: 20px; border-radius: 6px; }
+    .step h2 { color: #3b82f6; margin-bottom: 10px; font-size: 20px; }
+    .step p { color: #ccc; margin-bottom: 10px; }
+    .code-block { background: #1a1a1a; border: 1px solid #333; padding: 15px; border-radius: 6px; margin: 15px 0; font-family: 'Monaco', 'Courier New', monospace; font-size: 13px; overflow-x: auto; }
+    .code-block code { color: #10b981; }
+    .button-group { display: flex; gap: 10px; margin-top: 20px; }
+    .btn { padding: 12px 24px; border-radius: 6px; border: none; font-size: 14px; cursor: pointer; font-weight: 600; }
+    .btn-primary { background: #3b82f6; color: white; }
+    .btn-primary:hover { background: #2563eb; }
+    .btn-secondary { background: #242424; color: #fff; border: 1px solid #333; }
+    .btn-secondary:hover { background: #333; }
+    .warning { background: #332211; border-left: 4px solid #f59e0b; padding: 15px; border-radius: 6px; margin: 15px 0; color: #fcd34d; }
+    .success { background: #113322; border-left: 4px solid #10b981; padding: 15px; border-radius: 6px; margin: 15px 0; color: #d1fae5; }
+    .tabs { display: flex; gap: 10px; margin-bottom: 20px; border-bottom: 1px solid #333; padding-bottom: 10px; }
+    .tab { padding: 8px 16px; cursor: pointer; color: #888; border-bottom: 2px solid transparent; }
+    .tab.active { color: #3b82f6; border-bottom-color: #3b82f6; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🚀 Quicken Finance</h1>
+    <p class="subtitle">Personal Finance App - Deployment Guide</p>
+
+    <div class="success">
+      ✅ <strong>Good news!</strong> Your app is built and ready. Git repo is initialized. You just need 3 quick steps.
+    </div>
+
+    <!-- STEP 1 -->
+    <div class="step">
+      <h2>Step 1️⃣: Create GitHub Repository</h2>
+      <p>You should already have a tab open for this. If not:</p>
+      <div class="code-block"><code>https://github.com/new</code></div>
+      <ol style="margin-left: 20px; margin-top: 10px;">
+        <li><strong>Sign in</strong> to your GitHub account</li>
+        <li><strong>Repository name:</strong> <code style="background: #333; padding: 2px 6px; border-radius: 3px;">quicken-finance</code></li>
+        <li><strong>Description:</strong> Personal Finance App</li>
+        <li><strong>Click "Create repository"</strong></li>
+        <li><strong>Copy the URL</strong> that appears (looks like: <code style="background: #333; padding: 2px 6px; border-radius: 3px;">https://github.com/YOUR_USERNAME/quicken-finance.git</code>)</li>
+      </ol>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="step">
+      <h2>Step 2️⃣: Push Code to GitHub</h2>
+      <p>Open Terminal and copy-paste these commands:</p>
+      <div class="code-block"><code>cd /Users/aedandavis/Library/Application\ Support/Claude/scratch-workspaces/b2b7db58-d510-4aeb-b920-2f736ed63f71/8095106e-cc7b-4a23-bc1c-048d62989d7c/scratch-2026-12-09-b8fda5
+
+git remote add origin https://github.com/YOUR_USERNAME/quicken-finance.git
+git push -u origin main</code></div>
+      <div class="warning">
+        ⚠️ <strong>Replace YOUR_USERNAME</strong> with your actual GitHub username
+      </div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="step">
+      <h2>Step 3️⃣: Deploy on Railway</h2>
+      <p>You should have Railway open in another tab. If not:</p>
+      <div class="code-block"><code>https://railway.app</code></div>
+      <ol style="margin-left: 20px; margin-top: 10px;">
+        <li><strong>Sign up with GitHub</strong> (easiest)</li>
+        <li><strong>Click "New Project"</strong></li>
+        <li><strong>Select "Deploy from GitHub repo"</strong></li>
+        <li><strong>Find and select</strong> <code style="background: #333; padding: 2px 6px; border-radius: 3px;">quicken-finance</code></li>
+        <li><strong>Click "Deploy"</strong></li>
+        <li><strong>Wait 3-5 minutes</strong> ⏳</li>
+        <li><strong>Get your live URL!</strong> 🎉</li>
+      </ol>
+    </div>
+
+    <!-- FINAL STEP -->
+    <div class="success">
+      <h3>✨ You're Done!</h3>
+      <p>Your personal finance app is now live on the cloud. You can:</p>
+      <ul style="margin-left: 20px; margin-top: 10px;">
+        <li>Access it from anywhere on any device</li>
+        <li>Close your computer and still use it</li>
+        <li>Invite others to use it</li>
+        <li>Manage all your finances in one place</li>
+      </ul>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #333;">
+      <h3 style="margin-bottom: 15px;">📋 Quick Links</h3>
+      <div class="button-group">
+        <button class="btn btn-primary" onclick="window.open('https://github.com/new')">GitHub New Repo</button>
+        <button class="btn btn-primary" onclick="window.open('https://railway.app')">Railway.app</button>
+        <button class="btn btn-secondary" onclick="copyCommand()">Copy GitHub Commands</button>
+      </div>
+    </div>
+
+    <script>
+      function copyCommand() {
+        const cmd = `cd /Users/aedandavis/Library/Application\\ Support/Claude/scratch-workspaces/b2b7db58-d510-4aeb-b920-2f736ed63f71/8095106e-cc7b-4a23-bc1c-048d62989d7c/scratch-2026-12-09-b8fda5
+
+git remote add origin https://github.com/YOUR_USERNAME/quicken-finance.git
+git push -u origin main`;
+        navigator.clipboard.writeText(cmd);
+        alert('Commands copied! Paste in Terminal and replace YOUR_USERNAME');
+      }
+    </script>
+  </div>
+</body>
+</html>

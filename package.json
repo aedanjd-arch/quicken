@@ -1,0 +1,16 @@
+{
+  "name": "quicken-finance",
+  "version": "1.0.0",
+  "description": "Personal Finance App - Like Quicken Classic",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"cd server && node index.js\" \"cd client && npm run dev\"",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js",
+    "server": "cd server && node index.js"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
