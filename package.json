@@ -5,8 +5,9 @@
   "main": "server/index.js",
   "type": "module",
   "scripts": {
+    "postinstall": "npm install --prefix server && npm install --prefix client",
     "dev": "concurrently \"cd server && node index.js\" \"cd client && npm run dev\"",
-    "build": "cd client && npm run build",
+    "build": "npm install --prefix client && npm run build --prefix client",
     "start": "node server/index.js",
     "server": "cd server && node index.js"
   },
