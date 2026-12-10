@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "concurrently \"cd server && node index.js\" \"cd client && npm run dev\"",
     "build": "cd client && npm install && npm run build",
-    "start": "npm install --omit=dev && cd server && npm install --omit=dev && node index.js",
+    "start": "cd client && npm install && npm run build && cd .. && npm install --omit=dev && cd server && npm install --omit=dev && node index.js",
     "server": "cd server && node index.js"
   },
   "dependencies": {
