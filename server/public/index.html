@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quicken Finance</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #1a1a1a; color: #fff; font-family: system-ui; padding: 20px; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    h1 { margin: 30px 0; color: #4CAF50; }
+    h2 { margin: 20px 0 10px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 15px 0; }
+    .card { background: #2a2a2a; padding: 20px; border-radius: 8px; border-left: 4px solid #4CAF50; }
+    .card h3 { margin-bottom: 10px; font-size: 14px; opacity: 0.8; }
+    .card p { font-size: 24px; font-weight: bold; color: #4CAF50; }
+    button { background: #4CAF50; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; margin: 5px; }
+    input, select { background: #333; color: white; border: 1px solid #444; padding: 8px; margin: 5px; border-radius: 4px; }
+    .transaction { background: #2a2a2a; padding: 12px; margin: 8px 0; border-radius: 5px; display: flex; justify-content: space-between; }
+    .success { color: #4CAF50; }
+    .error { color: #ff6b6b; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>💰 Quicken Finance</h1>
+    <p style="margin-bottom: 20px; opacity: 0.8;">Personal Finance Manager</p>
+    
+    <div class="grid">
+      <div class="card">
+        <h3>Net Worth</h3>
+        <p id="networth">$0.00</p>
+      </div>
+      <div class="card">
+        <h3>Total Income</h3>
+        <p id="income">$0.00</p>
+      </div>
+      <div class="card">
+        <h3>Total Expenses</h3>
+        <p id="expenses">$0.00</p>
+      </div>
+    </div>
+
+    <h2>📊 Accounts</h2>
+    <div id="accounts-list" class="grid"></div>
+    <div style="margin: 20px 0;">
+      <input id="accountName" type="text" placeholder="Account name">
+      <select id="accountType"><option>Checking</option><option>Savings</option><option>Credit Card</option></select>
+      <input id="accountBalance" type="number" placeholder="Balance" value="0">
+      <button onclick="addAccount()">+ Add Account</button>
+    </div>
+
+    <h2>💳 Recent Transactions</h2>
+    <div id="transactions-list"></div>
+    <div style="margin: 20px 0;">
+      <input id="txAmount" type="number" placeholder="Amount" value="0">
+      <select id="txType"><option>Income</option><option>Expense</option></select>
+      <input id="txDesc" type="text" placeholder="Description">
+      <button onclick="addTransaction()">+ Add Transaction</button>
+    </div>
+  </div>
+
+  <script>
+    const API = 'https://quicken-production.railway.app';
+    
+    async function loadAccounts() {
+      try {
+        const res = await fetch(API + '/api/accounts');
+        const accounts = await res.json();
+        const list = document.getElementById('accounts-list');
+        list.innerHTML = accounts.map(a => `
+          <div class="card">
+            <h3>${a.name}</h3>
+            <p style="font-size: 12px; opacity: 0.7; margin-bottom: 10px;">${a.type}</p>
+            <p class="success">$${parseFloat(a.balance || 0).toFixed(2)}</p>
+          </div>
+        `).join('');
+      } catch (e) { console.error(e); }
+    }
+
+    async function addAccount() {
+      const name = document.getElementById('accountName').value;
+      const type = document.getElementById('accountType').value;
+      const balance = parseFloat(document.getElementById('accountBalance').value) || 0;
+      if (!name) return alert('Enter account name');
+      
+      try {
+        await fetch(API + '/api/accounts', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, type, balance })
+        });
+        loadAccounts();
+        document.getElementById('accountName').value = '';
+      } catch (e) { alert('Error: ' + e.message); }
+    }
+
+    async function loadTransactions() {
+      try {
+        const res = await fetch(API + '/api/transactions');
+        const txs = await res.json();
+        const list = document.getElementById('transactions-list');
+        list.innerHTML = txs.slice(0, 20).map(t => `
+          <div class="transaction">
+            <span>${t.description || 'Transaction'}</span>
+            <span class="${t.type === 'Income' ? 'success' : 'error'}">
+              ${t.type === 'Income' ? '+' : '-'}$${Math.abs(parseFloat(t.amount || 0)).toFixed(2)}
+            </span>
+          </div>
+        `).join('');
+      } catch (e) { console.error(e); }
+    }
+
+    async function addTransaction() {
+      const amount = parseFloat(document.getElementById('txAmount').value) || 0;
+      const type = document.getElementById('txType').value;
+      const description = document.getElementById('txDesc').value;
+      if (amount === 0) return alert('Enter amount');
+      
+      try {
+        await fetch(API + '/api/transactions', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ account_id: 1, amount: type === 'Income' ? amount : -amount, type, description })
+        });
+        loadTransactions();
+        loadAccounts();
+        document.getElementById('txAmount').value = '';
+        document.getElementById('txDesc').value = '';
+      } catch (e) { alert('Error: ' + e.message); }
+    }
+
+    loadAccounts();
+    loadTransactions();
+  </script>
+</body>
+</html>

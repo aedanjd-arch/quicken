@@ -5,9 +5,9 @@
   "main": "server/index.js",
   "type": "module",
   "scripts": {
-    "dev": "concurrently \"cd server && node index.js\" \"cd client && npm run dev\"",
-    "build": "cd client && npm install && npm run build",
-    "start": "cd client && npm install && npm run build && cd .. && npm install --omit=dev && cd server && npm install --omit=dev && node index.js",
+    "dev": "cd server && node index.js",
+    "build": "echo 'No build needed'",
+    "start": "npm install --omit=dev && cd server && npm install --omit=dev && node index.js",
     "server": "cd server && node index.js"
   },
   "dependencies": {
