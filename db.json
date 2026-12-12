@@ -1,0 +1,1438 @@
+{
+  "currentProfile": "my_actual",
+  "profiles": {
+    "real": {
+      "name": "Real",
+      "accounts": [
+        {
+          "id": 1796955530052,
+          "name": "Chase Checking",
+          "type": "Checking",
+          "balance": 5000,
+          "created_at": "2026-12-11T02:18:50.052Z"
+        },
+        {
+          "id": 1796955625520,
+          "name": "feh",
+          "type": "Checking",
+          "balance": 0,
+          "created_at": "2026-12-11T02:20:25.520Z"
+        },
+        {
+          "id": 1796955678093,
+          "name": "USAA acc",
+          "type": "Checking",
+          "balance": 1123,
+          "created_at": "2026-12-11T02:21:18.093Z"
+        },
+        {
+          "id": 1796955692305,
+          "name": "Cashapp",
+          "type": "Checking",
+          "balance": 135,
+          "created_at": "2026-12-11T02:21:32.305Z"
+        },
+        {
+          "id": 1796956015973,
+          "name": "Harborview Checking",
+          "type": "Checking",
+          "balance": 4286.73,
+          "created_at": "2026-12-11T02:26:55.973Z"
+        },
+        {
+          "id": 1796956016188,
+          "name": "Harborview High-Yield Savings",
+          "type": "Savings",
+          "balance": 12540.18,
+          "created_at": "2026-12-11T02:26:56.188Z"
+        },
+        {
+          "id": 1796956016405,
+          "name": "Summit Rewards Visa",
+          "type": "Credit Card",
+          "balance": -1342.65,
+          "created_at": "2026-12-11T02:26:56.405Z"
+        },
+        {
+          "id": 1796956016619,
+          "name": "Gulfstream Cash Back Mastercard",
+          "type": "Credit Card",
+          "balance": -487.2,
+          "created_at": "2026-12-11T02:26:56.619Z"
+        },
+        {
+          "id": 1796956016838,
+          "name": "Brightpath Brokerage",
+          "type": "Investment",
+          "balance": 7923.56,
+          "created_at": "2026-12-11T02:26:56.838Z"
+        },
+        {
+          "id": 1797029201234,
+          "name": "Test Account",
+          "type": "Savings",
+          "balance": 1000,
+          "created_at": "2026-12-11T22:46:41.234Z"
+        }
+      ],
+      "transactions": [
+        {
+          "id": 1796955825734,
+          "account_id": 1,
+          "amount": 156,
+          "type": "Expense",
+          "description": "groceries",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:23:45.734Z"
+        },
+        {
+          "id": 1796955841832,
+          "account_id": 1,
+          "amount": 1923,
+          "type": "Income",
+          "description": "Claude",
+          "category": "Salary",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:24:01.832Z"
+        },
+        {
+          "id": 1796955967028,
+          "account_id": 1,
+          "amount": 1450,
+          "type": "Expense",
+          "description": "Greenfield Apartments - Rent",
+          "category": "Rent",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:07.028Z"
+        },
+        {
+          "id": 1796955979561,
+          "account_id": 1,
+          "amount": 64.99,
+          "type": "Expense",
+          "description": "Brightwave Internet",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:19.561Z"
+        },
+        {
+          "id": 1796955979829,
+          "account_id": 1,
+          "amount": 0,
+          "type": "Expense",
+          "description": "",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:19.829Z"
+        },
+        {
+          "id": 1796955980077,
+          "account_id": 1,
+          "amount": 0,
+          "type": "Expense",
+          "description": "Shell Fuel",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:20.077Z"
+        },
+        {
+          "id": 1796955980176,
+          "account_id": 1,
+          "amount": 0,
+          "type": "Income",
+          "description": "Northstar Logistics - Payroll",
+          "category": "Salary",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:20.176Z"
+        },
+        {
+          "id": 1796955998212,
+          "account_id": 1,
+          "amount": 87.34,
+          "type": "Expense",
+          "description": "Publix #1482",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:38.212Z"
+        },
+        {
+          "id": 1796955998427,
+          "account_id": 1,
+          "amount": 41.22,
+          "type": "Expense",
+          "description": "Shell Fuel",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:38.427Z"
+        },
+        {
+          "id": 1796955998644,
+          "account_id": 1,
+          "amount": 2184.5,
+          "type": "Income",
+          "description": "Northstar Logistics - Payroll",
+          "category": "Salary",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:38.644Z"
+        },
+        {
+          "id": 1796955998860,
+          "account_id": 1,
+          "amount": 11.99,
+          "type": "Expense",
+          "description": "Spotify Premium",
+          "category": "Entertainment",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:38.860Z"
+        },
+        {
+          "id": 1796955999068,
+          "account_id": 1,
+          "amount": 13.48,
+          "type": "Expense",
+          "description": "Chipotle",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:39.068Z"
+        },
+        {
+          "id": 1796955999283,
+          "account_id": 1,
+          "amount": 6.27,
+          "type": "Expense",
+          "description": "Dunkin",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:39.283Z"
+        },
+        {
+          "id": 1796955999499,
+          "account_id": 1,
+          "amount": 34.89,
+          "type": "Expense",
+          "description": "Amazon Marketplace",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:39.499Z"
+        },
+        {
+          "id": 1796955999728,
+          "account_id": 1,
+          "amount": 24.99,
+          "type": "Expense",
+          "description": "Planet Fitness",
+          "category": "Health",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:39.728Z"
+        },
+        {
+          "id": 1796955999930,
+          "account_id": 1,
+          "amount": 62.15,
+          "type": "Expense",
+          "description": "Target #2217",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:39.930Z"
+        },
+        {
+          "id": 1796956000145,
+          "account_id": 1,
+          "amount": 25,
+          "type": "Income",
+          "description": "Venmo from J. Rivera",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:40.145Z"
+        },
+        {
+          "id": 1796956000362,
+          "account_id": 1,
+          "amount": 15.49,
+          "type": "Expense",
+          "description": "Netflix",
+          "category": "Entertainment",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:40.362Z"
+        },
+        {
+          "id": 1796956000578,
+          "account_id": 1,
+          "amount": 18,
+          "type": "Expense",
+          "description": "Sunrise Car Wash",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:40.578Z"
+        },
+        {
+          "id": 1796956000793,
+          "account_id": 1,
+          "amount": 112.76,
+          "type": "Expense",
+          "description": "Walmart Supercenter",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:40.793Z"
+        },
+        {
+          "id": 1796956001009,
+          "account_id": 1,
+          "amount": 79.99,
+          "type": "Expense",
+          "description": "Sports Authority Outlet",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:41.009Z"
+        },
+        {
+          "id": 1796956001225,
+          "account_id": 1,
+          "amount": 318,
+          "type": "Expense",
+          "description": "Coastal Federal Auto Loan",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:41.225Z"
+        },
+        {
+          "id": 1796956001442,
+          "account_id": 1,
+          "amount": 7.65,
+          "type": "Expense",
+          "description": "Starbucks",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:41.442Z"
+        },
+        {
+          "id": 1796956001661,
+          "account_id": 1,
+          "amount": 46.3,
+          "type": "Expense",
+          "description": "Texas Roadhouse",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:41.661Z"
+        },
+        {
+          "id": 1796956001873,
+          "account_id": 1,
+          "amount": 19.99,
+          "type": "Expense",
+          "description": "Steam Games",
+          "category": "Entertainment",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:41.873Z"
+        },
+        {
+          "id": 1796956002089,
+          "account_id": 1,
+          "amount": 31.42,
+          "type": "Income",
+          "description": "Harborview Interest",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:42.089Z"
+        },
+        {
+          "id": 1796956002304,
+          "account_id": 1,
+          "amount": 28.5,
+          "type": "Expense",
+          "description": "AMC Theatres",
+          "category": "Entertainment",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:42.304Z"
+        },
+        {
+          "id": 1796956002518,
+          "account_id": 1,
+          "amount": 14.82,
+          "type": "Expense",
+          "description": "CVS Pharmacy",
+          "category": "Health",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:42.518Z"
+        },
+        {
+          "id": 1796956002732,
+          "account_id": 1,
+          "amount": 96.4,
+          "type": "Expense",
+          "description": "Duke Energy",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:42.732Z"
+        },
+        {
+          "id": 1796956002949,
+          "account_id": 1,
+          "amount": 11.94,
+          "type": "Expense",
+          "description": "Chick-fil-A",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:42.949Z"
+        },
+        {
+          "id": 1796956003162,
+          "account_id": 1,
+          "amount": 53.27,
+          "type": "Expense",
+          "description": "Home Depot",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:43.162Z"
+        },
+        {
+          "id": 1796956003380,
+          "account_id": 1,
+          "amount": 2184.5,
+          "type": "Income",
+          "description": "Northstar Logistics - Payroll",
+          "category": "Salary",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:26:43.380Z"
+        },
+        {
+          "id": 1796956029115,
+          "account_id": 1,
+          "amount": 1923,
+          "type": "Income",
+          "description": "Claude - Salary",
+          "category": "Salary",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:09.115Z"
+        },
+        {
+          "id": 1796956029331,
+          "account_id": 1,
+          "amount": 1923,
+          "type": "Income",
+          "description": "Claude - Salary",
+          "category": "Salary",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:09.331Z"
+        },
+        {
+          "id": 1796956029548,
+          "account_id": 1,
+          "amount": 1923,
+          "type": "Income",
+          "description": "Claude - Salary",
+          "category": "Salary",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:09.548Z"
+        },
+        {
+          "id": 1796956029765,
+          "account_id": 1,
+          "amount": 1923,
+          "type": "Income",
+          "description": "Claude - Salary",
+          "category": "Salary",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:09.765Z"
+        },
+        {
+          "id": 1796956029988,
+          "account_id": 1,
+          "amount": 2500,
+          "type": "Income",
+          "description": "Claude - Performance Bonus",
+          "category": "Bonus",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:09.988Z"
+        },
+        {
+          "id": 1796956030195,
+          "account_id": 1,
+          "amount": 1200,
+          "type": "Income",
+          "description": "Claude - Q4 Bonus",
+          "category": "Bonus",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:10.195Z"
+        },
+        {
+          "id": 1796956030411,
+          "account_id": 1,
+          "amount": 850,
+          "type": "Income",
+          "description": "Claude - Referral Bonus",
+          "category": "Bonus",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:10.411Z"
+        },
+        {
+          "id": 1796956030625,
+          "account_id": 1,
+          "amount": 640,
+          "type": "Income",
+          "description": "Claude - Freelance Payout",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:10.625Z"
+        },
+        {
+          "id": 1796956030837,
+          "account_id": 1,
+          "amount": 420,
+          "type": "Income",
+          "description": "Claude - Consulting Fee",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:10.837Z"
+        },
+        {
+          "id": 1796956031059,
+          "account_id": 1,
+          "amount": 375.5,
+          "type": "Income",
+          "description": "Claude - Contract Work",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:11.059Z"
+        },
+        {
+          "id": 1796956031275,
+          "account_id": 1,
+          "amount": 300,
+          "type": "Income",
+          "description": "Claude - Holiday Bonus",
+          "category": "Bonus",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:11.275Z"
+        },
+        {
+          "id": 1796956031488,
+          "account_id": 1,
+          "amount": 215.75,
+          "type": "Income",
+          "description": "Claude - Dividend Payout",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:11.488Z"
+        },
+        {
+          "id": 1796956031707,
+          "account_id": 1,
+          "amount": 150,
+          "type": "Income",
+          "description": "Claude - Cash Reward",
+          "category": "Bonus",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:11.707Z"
+        },
+        {
+          "id": 1796956031926,
+          "account_id": 1,
+          "amount": 99.99,
+          "type": "Income",
+          "description": "Claude - Cashback Credit",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:11.926Z"
+        },
+        {
+          "id": 1796956074348,
+          "account_id": 1,
+          "amount": 1450,
+          "type": "Expense",
+          "description": "Greenfield Apartments - Rent",
+          "category": "Rent",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:54.348Z"
+        },
+        {
+          "id": 1796956074487,
+          "account_id": 1,
+          "amount": 1450,
+          "type": "Expense",
+          "description": "Greenfield Apartments - Rent",
+          "category": "Rent",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:54.487Z"
+        },
+        {
+          "id": 1796956074633,
+          "account_id": 1,
+          "amount": 132.48,
+          "type": "Expense",
+          "description": "Publix #1482",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:54.633Z"
+        },
+        {
+          "id": 1796956074781,
+          "account_id": 1,
+          "amount": 96.17,
+          "type": "Expense",
+          "description": "Aldi",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:54.781Z"
+        },
+        {
+          "id": 1796956074930,
+          "account_id": 1,
+          "amount": 148.9,
+          "type": "Expense",
+          "description": "Costco Wholesale",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:54.930Z"
+        },
+        {
+          "id": 1796956075077,
+          "account_id": 1,
+          "amount": 58.33,
+          "type": "Expense",
+          "description": "Trader Joe's",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:55.077Z"
+        },
+        {
+          "id": 1796956075223,
+          "account_id": 1,
+          "amount": 74.21,
+          "type": "Expense",
+          "description": "Winn-Dixie",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:55.223Z"
+        },
+        {
+          "id": 1796956075371,
+          "account_id": 1,
+          "amount": 121.05,
+          "type": "Expense",
+          "description": "Walmart Supercenter",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:55.371Z"
+        },
+        {
+          "id": 1796956075517,
+          "account_id": 1,
+          "amount": 39.64,
+          "type": "Expense",
+          "description": "Whole Foods Market",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:55.517Z"
+        },
+        {
+          "id": 1796956075665,
+          "account_id": 1,
+          "amount": 96.4,
+          "type": "Expense",
+          "description": "Duke Energy",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:55.665Z"
+        },
+        {
+          "id": 1796956075813,
+          "account_id": 1,
+          "amount": 104.72,
+          "type": "Expense",
+          "description": "Duke Energy",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:55.813Z"
+        },
+        {
+          "id": 1796956075959,
+          "account_id": 1,
+          "amount": 64.99,
+          "type": "Expense",
+          "description": "Brightwave Internet",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:55.959Z"
+        },
+        {
+          "id": 1796956076106,
+          "account_id": 1,
+          "amount": 64.99,
+          "type": "Expense",
+          "description": "Brightwave Internet",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:56.106Z"
+        },
+        {
+          "id": 1796956076252,
+          "account_id": 1,
+          "amount": 85,
+          "type": "Expense",
+          "description": "Verizon Wireless",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:56.252Z"
+        },
+        {
+          "id": 1796956076400,
+          "account_id": 1,
+          "amount": 85,
+          "type": "Expense",
+          "description": "Verizon Wireless",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:56.400Z"
+        },
+        {
+          "id": 1796956076547,
+          "account_id": 1,
+          "amount": 42.18,
+          "type": "Expense",
+          "description": "City Water & Sewer",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:56.547Z"
+        },
+        {
+          "id": 1796956076691,
+          "account_id": 1,
+          "amount": 42.18,
+          "type": "Expense",
+          "description": "City Water & Sewer",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:56.691Z"
+        },
+        {
+          "id": 1796956076838,
+          "account_id": 1,
+          "amount": 44.8,
+          "type": "Expense",
+          "description": "Shell Fuel",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:56.838Z"
+        },
+        {
+          "id": 1796956076984,
+          "account_id": 1,
+          "amount": 52.36,
+          "type": "Expense",
+          "description": "RaceTrac",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:56.984Z"
+        },
+        {
+          "id": 1796956077131,
+          "account_id": 1,
+          "amount": 38.91,
+          "type": "Expense",
+          "description": "Wawa Fuel",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:57.131Z"
+        },
+        {
+          "id": 1796956077278,
+          "account_id": 1,
+          "amount": 47.25,
+          "type": "Expense",
+          "description": "Chevron",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:57.278Z"
+        },
+        {
+          "id": 1796956077424,
+          "account_id": 1,
+          "amount": 318,
+          "type": "Expense",
+          "description": "Coastal Federal Auto Loan",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:57.424Z"
+        },
+        {
+          "id": 1796956077571,
+          "account_id": 1,
+          "amount": 318,
+          "type": "Expense",
+          "description": "Coastal Federal Auto Loan",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:57.571Z"
+        },
+        {
+          "id": 1796956077715,
+          "account_id": 1,
+          "amount": 142,
+          "type": "Expense",
+          "description": "Geico Auto Insurance",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:57.715Z"
+        },
+        {
+          "id": 1796956077862,
+          "account_id": 1,
+          "amount": 142,
+          "type": "Expense",
+          "description": "Geico Auto Insurance",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:57.862Z"
+        },
+        {
+          "id": 1796956078007,
+          "account_id": 1,
+          "amount": 22.5,
+          "type": "Expense",
+          "description": "Uber Trip",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:58.007Z"
+        },
+        {
+          "id": 1796956078152,
+          "account_id": 1,
+          "amount": 17.8,
+          "type": "Expense",
+          "description": "Lyft Ride",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:58.152Z"
+        },
+        {
+          "id": 1796956078298,
+          "account_id": 1,
+          "amount": 89.99,
+          "type": "Expense",
+          "description": "Firestone Tire & Auto",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:58.298Z"
+        },
+        {
+          "id": 1796956078445,
+          "account_id": 1,
+          "amount": 14,
+          "type": "Expense",
+          "description": "SunPass Toll",
+          "category": "Transport",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:58.445Z"
+        },
+        {
+          "id": 1796956078589,
+          "account_id": 1,
+          "amount": 15.49,
+          "type": "Expense",
+          "description": "Netflix",
+          "category": "Entertainment",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:58.589Z"
+        },
+        {
+          "id": 1796956078737,
+          "account_id": 1,
+          "amount": 11.99,
+          "type": "Expense",
+          "description": "Spotify Premium",
+          "category": "Entertainment",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:58.737Z"
+        },
+        {
+          "id": 1796956078881,
+          "account_id": 1,
+          "amount": 13.99,
+          "type": "Expense",
+          "description": "Hulu",
+          "category": "Entertainment",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:58.881Z"
+        },
+        {
+          "id": 1796956079026,
+          "account_id": 1,
+          "amount": 10.99,
+          "type": "Expense",
+          "description": "Disney+",
+          "category": "Entertainment",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:59.026Z"
+        },
+        {
+          "id": 1796956079172,
+          "account_id": 1,
+          "amount": 19.99,
+          "type": "Expense",
+          "description": "Steam Games",
+          "category": "Entertainment",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:59.172Z"
+        },
+        {
+          "id": 1796956079316,
+          "account_id": 1,
+          "amount": 59.99,
+          "type": "Expense",
+          "description": "PlayStation Store",
+          "category": "Entertainment",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:59.316Z"
+        },
+        {
+          "id": 1796956079461,
+          "account_id": 1,
+          "amount": 28.5,
+          "type": "Expense",
+          "description": "AMC Theatres",
+          "category": "Entertainment",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:59.461Z"
+        },
+        {
+          "id": 1796956079607,
+          "account_id": 1,
+          "amount": 34,
+          "type": "Expense",
+          "description": "Dave & Buster's",
+          "category": "Entertainment",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:59.607Z"
+        },
+        {
+          "id": 1796956079753,
+          "account_id": 1,
+          "amount": 9.99,
+          "type": "Expense",
+          "description": "YouTube Premium",
+          "category": "Entertainment",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:59.753Z"
+        },
+        {
+          "id": 1796956079901,
+          "account_id": 1,
+          "amount": 84,
+          "type": "Expense",
+          "description": "Ticketmaster",
+          "category": "Entertainment",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:27:59.901Z"
+        },
+        {
+          "id": 1796956080047,
+          "account_id": 1,
+          "amount": 24.99,
+          "type": "Expense",
+          "description": "Planet Fitness",
+          "category": "Health",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:00.047Z"
+        },
+        {
+          "id": 1796956080195,
+          "account_id": 1,
+          "amount": 24.99,
+          "type": "Expense",
+          "description": "Planet Fitness",
+          "category": "Health",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:00.195Z"
+        },
+        {
+          "id": 1796956080342,
+          "account_id": 1,
+          "amount": 14.82,
+          "type": "Expense",
+          "description": "CVS Pharmacy",
+          "category": "Health",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:00.342Z"
+        },
+        {
+          "id": 1796956080488,
+          "account_id": 1,
+          "amount": 28.4,
+          "type": "Expense",
+          "description": "Walgreens",
+          "category": "Health",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:00.488Z"
+        },
+        {
+          "id": 1796956080634,
+          "account_id": 1,
+          "amount": 35,
+          "type": "Expense",
+          "description": "Bayside Family Dental - Copay",
+          "category": "Health",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:00.634Z"
+        },
+        {
+          "id": 1796956080781,
+          "account_id": 1,
+          "amount": 40,
+          "type": "Expense",
+          "description": "Urgent Care Plus - Copay",
+          "category": "Health",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:00.781Z"
+        },
+        {
+          "id": 1796956080924,
+          "account_id": 1,
+          "amount": 18.75,
+          "type": "Expense",
+          "description": "GNC",
+          "category": "Health",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:00.924Z"
+        },
+        {
+          "id": 1796956081072,
+          "account_id": 1,
+          "amount": 13.48,
+          "type": "Expense",
+          "description": "Chipotle",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:01.072Z"
+        },
+        {
+          "id": 1796956081216,
+          "account_id": 1,
+          "amount": 11.94,
+          "type": "Expense",
+          "description": "Chick-fil-A",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:01.216Z"
+        },
+        {
+          "id": 1796956081364,
+          "account_id": 1,
+          "amount": 7.65,
+          "type": "Expense",
+          "description": "Starbucks",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:01.364Z"
+        },
+        {
+          "id": 1796956081513,
+          "account_id": 1,
+          "amount": 6.27,
+          "type": "Expense",
+          "description": "Dunkin",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:01.513Z"
+        },
+        {
+          "id": 1796956081658,
+          "account_id": 1,
+          "amount": 46.3,
+          "type": "Expense",
+          "description": "Texas Roadhouse",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:01.658Z"
+        },
+        {
+          "id": 1796956081806,
+          "account_id": 1,
+          "amount": 23.15,
+          "type": "Expense",
+          "description": "Panera Bread",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:01.806Z"
+        },
+        {
+          "id": 1796956081952,
+          "account_id": 1,
+          "amount": 16.42,
+          "type": "Expense",
+          "description": "Taco Bell",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:01.952Z"
+        },
+        {
+          "id": 1796956082099,
+          "account_id": 1,
+          "amount": 9.87,
+          "type": "Expense",
+          "description": "McDonald's",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:02.099Z"
+        },
+        {
+          "id": 1796956082244,
+          "account_id": 1,
+          "amount": 31.6,
+          "type": "Expense",
+          "description": "Domino's Pizza",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:02.244Z"
+        },
+        {
+          "id": 1796956082391,
+          "account_id": 1,
+          "amount": 27.85,
+          "type": "Expense",
+          "description": "DoorDash",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:02.391Z"
+        },
+        {
+          "id": 1796956082539,
+          "account_id": 1,
+          "amount": 38.2,
+          "type": "Expense",
+          "description": "Uber Eats",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:02.539Z"
+        },
+        {
+          "id": 1796956082686,
+          "account_id": 1,
+          "amount": 18.9,
+          "type": "Expense",
+          "description": "Publix Deli",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:02.686Z"
+        },
+        {
+          "id": 1796956082834,
+          "account_id": 1,
+          "amount": 12.34,
+          "type": "Expense",
+          "description": "Jimmy John's",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:02.834Z"
+        },
+        {
+          "id": 1796956082986,
+          "account_id": 1,
+          "amount": 52.75,
+          "type": "Expense",
+          "description": "Olive Garden",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:02.986Z"
+        },
+        {
+          "id": 1796956083128,
+          "account_id": 1,
+          "amount": 34.89,
+          "type": "Expense",
+          "description": "Amazon Marketplace",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:03.128Z"
+        },
+        {
+          "id": 1796956083271,
+          "account_id": 1,
+          "amount": 62.15,
+          "type": "Expense",
+          "description": "Target #2217",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:03.271Z"
+        },
+        {
+          "id": 1796956083417,
+          "account_id": 1,
+          "amount": 79.99,
+          "type": "Expense",
+          "description": "Sports Authority Outlet",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:03.417Z"
+        },
+        {
+          "id": 1796956083557,
+          "account_id": 1,
+          "amount": 53.27,
+          "type": "Expense",
+          "description": "Home Depot",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:03.557Z"
+        },
+        {
+          "id": 1796956083700,
+          "account_id": 1,
+          "amount": 44.99,
+          "type": "Expense",
+          "description": "Nike Store",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:03.700Z"
+        },
+        {
+          "id": 1796956083847,
+          "account_id": 1,
+          "amount": 89,
+          "type": "Expense",
+          "description": "Best Buy",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:03.847Z"
+        },
+        {
+          "id": 1796956083994,
+          "account_id": 1,
+          "amount": 29.99,
+          "type": "Expense",
+          "description": "Amazon Prime",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:03.994Z"
+        },
+        {
+          "id": 1796956084140,
+          "account_id": 1,
+          "amount": 21.47,
+          "type": "Expense",
+          "description": "Dollar General",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:04.140Z"
+        },
+        {
+          "id": 1796956084287,
+          "account_id": 1,
+          "amount": 67.5,
+          "type": "Expense",
+          "description": "Old Navy",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:04.287Z"
+        },
+        {
+          "id": 1796956084434,
+          "account_id": 1,
+          "amount": 119.99,
+          "type": "Expense",
+          "description": "Foot Locker",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:04.434Z"
+        },
+        {
+          "id": 1796956084582,
+          "account_id": 1,
+          "amount": 15,
+          "type": "Expense",
+          "description": "Barber Shop - Cuts & Co",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:04.582Z"
+        },
+        {
+          "id": 1796956084730,
+          "account_id": 1,
+          "amount": 8.99,
+          "type": "Expense",
+          "description": "iCloud Storage",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:04.730Z"
+        },
+        {
+          "id": 1796956084877,
+          "account_id": 1,
+          "amount": 19.99,
+          "type": "Expense",
+          "description": "Lowe's",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:04.877Z"
+        },
+        {
+          "id": 1796956085024,
+          "account_id": 1,
+          "amount": 12.99,
+          "type": "Expense",
+          "description": "Petco",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:05.024Z"
+        },
+        {
+          "id": 1796956085172,
+          "account_id": 1,
+          "amount": 75,
+          "type": "Expense",
+          "description": "Hollister",
+          "category": "Other",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:05.172Z"
+        },
+        {
+          "id": 1796956100862,
+          "account_id": 1,
+          "amount": 148.9,
+          "type": "Expense",
+          "description": "Costco Wholesale",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:20.862Z"
+        },
+        {
+          "id": 1796956102971,
+          "account_id": 1,
+          "amount": 58.33,
+          "type": "Expense",
+          "description": "Trader Joe's",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:22.971Z"
+        },
+        {
+          "id": 1796956105077,
+          "account_id": 1,
+          "amount": 74.21,
+          "type": "Expense",
+          "description": "Winn-Dixie",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:25.077Z"
+        },
+        {
+          "id": 1796956107188,
+          "account_id": 1,
+          "amount": 121.05,
+          "type": "Expense",
+          "description": "Walmart Supercenter",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:27.188Z"
+        },
+        {
+          "id": 1796956109295,
+          "account_id": 1,
+          "amount": 39.64,
+          "type": "Expense",
+          "description": "Whole Foods Market",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:29.295Z"
+        },
+        {
+          "id": 1796956111407,
+          "account_id": 1,
+          "amount": 96.4,
+          "type": "Expense",
+          "description": "Duke Energy",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:31.407Z"
+        },
+        {
+          "id": 1796956113517,
+          "account_id": 1,
+          "amount": 104.72,
+          "type": "Expense",
+          "description": "Duke Energy",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:33.517Z"
+        },
+        {
+          "id": 1796956115626,
+          "account_id": 1,
+          "amount": 64.99,
+          "type": "Expense",
+          "description": "Brightwave Internet",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:35.626Z"
+        },
+        {
+          "id": 1796956117733,
+          "account_id": 1,
+          "amount": 64.99,
+          "type": "Expense",
+          "description": "Brightwave Internet",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:37.733Z"
+        },
+        {
+          "id": 1796956119845,
+          "account_id": 1,
+          "amount": 85,
+          "type": "Expense",
+          "description": "Verizon Wireless",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:39.845Z"
+        },
+        {
+          "id": 1796956121531,
+          "account_id": 1,
+          "amount": 148.9,
+          "type": "Expense",
+          "description": "Costco Wholesale",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:41.531Z"
+        },
+        {
+          "id": 1796956121957,
+          "account_id": 1,
+          "amount": 85,
+          "type": "Expense",
+          "description": "Verizon Wireless",
+          "category": "Utilities",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:41.957Z"
+        },
+        {
+          "id": 1796956137154,
+          "account_id": 1,
+          "amount": 148.9,
+          "type": "Expense",
+          "description": "Costco Wholesale",
+          "category": "Groceries",
+          "date": "2026-12-11",
+          "created_at": "2026-12-11T02:28:57.154Z"
+        }
+      ],
+      "budgets": [],
+      "categories": []
+    },
+    "larp": {
+      "name": "Demo/LARP",
+      "accounts": [],
+      "transactions": [],
+      "budgets": [],
+      "categories": []
+    },
+    "my_actual": {
+      "name": "my actual",
+      "accounts": [],
+      "transactions": [],
+      "budgets": [],
+      "categories": []
+    }
+  }
+}
