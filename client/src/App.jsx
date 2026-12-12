@@ -135,7 +135,7 @@ function App() {
                     >
                       {profile.name}
                     </button>
-                    {!profile.isActive && profile.key !== 'real' && profile.key !== 'larp' && (
+                    {!profile.isActive && (
                       <button
                         className="delete-btn"
                         onClick={() => deleteProfile(profile.key)}

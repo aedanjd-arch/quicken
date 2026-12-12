@@ -127,9 +127,6 @@ app.post('/api/profiles/:key', (req, res) => {
 app.delete('/api/profiles/:key', (req, res) => {
   try {
     const key = req.params.key;
-    if (key === 'real' || key === 'larp') {
-      return res.status(400).json({ error: 'Cannot delete default profiles' });
-    }
     if (!db.profiles[key]) {
       return res.status(404).json({ error: 'Profile not found' });
     }
